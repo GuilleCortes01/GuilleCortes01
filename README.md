@@ -12,9 +12,7 @@ Actualmente estudio programación en **UTN** y **RollingCodeSchool**, mientras c
 
 * 🎓 Estudiante de programación
 * 💻 Enfocado en desarrollo **Full Stack**
-* 🔵 Principalmente trabajo con **C# y .NET**
 * 🌐 Desarrollo de aplicaciones web
-* 🗄️ Experiencia trabajando con bases de datos SQL y NoSQL
 * 🔧 Uso Git y GitHub para control de versiones
 * 📚 Siempre aprendiendo y mejorando mis habilidades
 
